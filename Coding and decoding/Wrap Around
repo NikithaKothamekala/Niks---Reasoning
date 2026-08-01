@@ -1,0 +1,27 @@
+# Reasoning Day 29 - Coding-Decoding
+
+## Alphabet Positions
+A = 1
+B = 2
+...
+Z = 26
+
+## +1 Shift
+CAT → DBU
+BOOK → CPPL
+
+## +2 Shift
+DOG → FQI
+JAVA → LCXC
+
+## -1 Shift
+DBU → CAT
+IFMMP → HELLO
+
+## Wrap Around
+Z → A
+Y → Z
+X → Y
+
+Example:
+XYZ → YZA
