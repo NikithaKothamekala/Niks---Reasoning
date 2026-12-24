@@ -1,0 +1,253 @@
+# 📘 Number Series – Topic 4: Alternate and Mixed-Operation Series
+
+## 1. What Is an Alternate Series?
+
+An alternate series is a number series in which two different patterns are followed alternately.
+
+To solve these questions, separate the numbers into:
+
+- Odd positions: 1st, 3rd, 5th, 7th...
+- Even positions: 2nd, 4th, 6th, 8th...
+
+Then find the pattern in each group.
+
+## 2. Alternate Addition Series
+
+### Example 1
+
+Find the missing number:
+
+`2, 10, 4, 20, 6, 30, 8, ?`
+
+Step 1: Separate odd and even positions.
+
+Odd positions:
+
+`2, 4, 6, 8`
+
+Pattern: Add 2.
+
+Even positions:
+
+`10, 20, 30, ?`
+
+Pattern: Add 10.
+
+30 + 10 = **40**
+
+✅ Answer: 40
+
+## 3. Alternate Square Series
+
+### Example 2
+
+Find the missing number:
+
+`1, 4, 3, 9, 5, 16, 7, ?`
+
+Step 1: Separate the positions.
+
+Odd positions:
+
+`1, 3, 5, 7`
+
+Pattern: Add 2.
+
+Even positions:
+
+`4, 9, 16, ?`
+
+These are square numbers:
+
+- 2 × 2 = 4
+- 3 × 3 = 9
+- 4 × 4 = 16
+- 5 × 5 = 25
+
+✅ Answer: 25
+
+## 4. Alternate Multiplication Series
+
+### Example 3
+
+Find the missing number:
+
+`3, 8, 4, 16, 5, 32, 6, ?`
+
+Step 1: Separate the positions.
+
+Odd positions:
+
+`3, 4, 5, 6`
+
+Pattern: Add 1.
+
+Even positions:
+
+`8, 16, 32, ?`
+
+Pattern:
+
+- 8 × 2 = 16
+- 16 × 2 = 32
+- 32 × 2 = 64
+
+✅ Answer: 64
+
+## 5. Mixed-Operation Series
+
+In this type, different mathematical operations are used one after another.
+
+Common operations:
+
+- Addition (+)
+- Subtraction (−)
+- Multiplication (×)
+- Division (÷)
+
+### Example 4
+
+Find the missing number:
+
+`2, 5, 10, 13, 26, 29, 58, ?`
+
+Step 1: Observe the operations.
+
+- 2 + 3 = 5
+- 5 × 2 = 10
+- 10 + 3 = 13
+- 13 × 2 = 26
+- 26 + 3 = 29
+- 29 × 2 = 58
+
+Step 2: Continue the pattern.
+
+58 + 3 = **61**
+
+✅ Answer: 61
+
+## 6. Mixed Multiplication and Subtraction
+
+### Example 5
+
+Find the missing number:
+
+`10, 20, 17, 34, 31, 62, 59, ?`
+
+Step 1: Observe the operations.
+
+- 10 × 2 = 20
+- 20 − 3 = 17
+- 17 × 2 = 34
+- 34 − 3 = 31
+- 31 × 2 = 62
+- 62 − 3 = 59
+
+Step 2: Continue.
+
+59 × 2 = **118**
+
+✅ Answer: 118
+
+## 7. Mixed Multiplication and Addition
+
+### Example 6
+
+Find the missing number:
+
+`2, 4, 7, 14, 17, 34, 37, ?`
+
+Step 1: Observe the operations.
+
+- 2 × 2 = 4
+- 4 + 3 = 7
+- 7 × 2 = 14
+- 14 + 3 = 17
+- 17 × 2 = 34
+- 34 + 3 = 37
+
+Step 2: Continue.
+
+37 × 2 = **74**
+
+✅ Answer: 74
+
+## 8. Alternate Increasing Differences
+
+### Example 7
+
+Find the missing number:
+
+`1, 2, 4, 7, 11, 16, ?`
+
+Step 1: Find the differences.
+
+- 2 − 1 = 1
+- 4 − 2 = 2
+- 7 − 4 = 3
+- 11 − 7 = 4
+- 16 − 11 = 5
+
+Step 2: Continue.
+
+Next difference = 6.
+
+16 + 6 = **22**
+
+✅ Answer: 22
+
+## 9. How to Identify These Patterns
+
+When solving a number series, follow this order:
+
+1. Check whether the numbers increase or decrease.
+2. Find the differences between consecutive numbers.
+3. Check whether odd and even positions have separate patterns.
+4. Check whether operations alternate.
+5. Check for square numbers or other familiar patterns.
+6. Verify the pattern using all the given numbers.
+
+## 10. Important Differences
+
+| Pattern | What to check |
+|---|---|
+| Alternate series | Separate odd and even positions |
+| Mixed operations | Check +, −, × and ÷ |
+| Increasing differences | Check whether gaps increase |
+| Square series | Check 1 × 1, 2 × 2, 3 × 3... |
+| Combination series | Check two or more patterns together |
+
+## 11. Practice Questions
+
+Find the missing number.
+
+1. `2, 10, 4, 20, 6, 30, 8, ?`
+2. `1, 4, 2, 8, 3, 12, 4, ?`
+3. `2, 5, 10, 13, 26, 29, 58, ?`
+4. `3, 6, 9, 18, 21, 42, 45, ?`
+5. `10, 20, 17, 34, 31, 62, 59, ?`
+6. `2, 4, 7, 14, 17, 34, 37, ?`
+7. `1, 2, 4, 7, 11, 16, ?`
+8. `5, 10, 8, 16, 14, 28, 26, ?`
+9. `2, 3, 6, 7, 14, 15, 30, ?`
+10. `1, 4, 3, 9, 5, 16, 7, ?`
+11. `3, 8, 4, 16, 5, 32, 6, ?`
+12. `2, 6, 3, 9, 4, 12, 5, ?`
+
+## 12. Final Revision
+
+- Alternate series: Separate odd and even positions.
+- Mixed-operation series: Observe changing mathematical operations.
+- Increasing differences: Find the gaps between numbers.
+- Square series: Check numbers such as 4, 9, 16, 25 and 36.
+- Always verify the pattern before choosing an answer.
+
+### Memory Trick 🧠
+
+**Separate → Observe → Calculate → Verify**
+
+This four-step method will help you solve alternate and mixed-operation questions.
+
+---
+
+**Topic 4: Alternate and Mixed-Operation Series – GitHub Notes Completed 📚**
