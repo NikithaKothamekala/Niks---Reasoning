@@ -1,0 +1,181 @@
+# 📘 Number Series – Topic 2: Prime Number Variations
+
+## 1. What Are Prime Numbers?
+
+A prime number is a number that has exactly two factors:
+
+1. 1
+2. The number itself.
+
+**Examples:** 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.
+
+Remember:
+- 2 is the only even prime number.
+- 1 is not a prime number.
+- Numbers like 4, 6, 8, 9 and 10 are not prime numbers.
+
+## 2. Consecutive Prime Number Series
+
+In this type, numbers follow the order of prime numbers.
+
+### Example 1
+
+Find the missing number:
+
+`2, 3, 5, 7, 11, 13, ?`
+
+The numbers are consecutive prime numbers.
+
+After 13 comes 17.
+
+✅ **Answer: 17**
+
+### Example 2
+
+Find the missing number:
+
+`3, 5, 7, 11, 13, 17, ?`
+
+The next prime number after 17 is 19.
+
+✅ **Answer: 19**
+
+## 3. Prime Numbers With Increasing Differences
+
+Sometimes the differences between numbers are consecutive prime numbers.
+
+### Example 3
+
+Find the missing number:
+
+`2, 4, 7, 12, 19, ?`
+
+Step 1: Find the differences.
+
+- 4 − 2 = 2
+- 7 − 4 = 3
+- 12 − 7 = 5
+- 19 − 12 = 7
+
+Differences:
+
+`2, 3, 5, 7`
+
+These are prime numbers.
+
+The next prime number is 11.
+
+Step 2: Add it to the last number.
+
+19 + 11 = **30**
+
+✅ **Answer: 30**
+
+## 4. Prime Number Multiplication Series
+
+In this type, consecutive prime numbers are multiplied.
+
+### Example 4
+
+Find the missing number:
+
+`2, 6, 30, 210, ?`
+
+Step 1: Understand the multiplication.
+
+- 2 × 3 = 6
+- 6 × 5 = 30
+- 30 × 7 = 210
+
+Step 2: The next prime number is 11.
+
+210 × 11 = **2310**
+
+✅ **Answer: 2310**
+
+## 5. Prime Numbers in Alternate Positions
+
+Sometimes prime numbers appear in odd or even positions.
+
+### Example 5
+
+Find the missing number:
+
+`2, 5, 3, 7, 5, 11, 7, ?`
+
+Separate the positions.
+
+**Odd positions:**
+
+`2, 3, 5, 7`
+
+These are consecutive prime numbers.
+
+**Even positions:**
+
+`5, 7, 11, ?`
+
+These are also consecutive prime numbers.
+
+The next prime number is 13.
+
+✅ **Answer: 13**
+
+## 6. How to Identify Prime Number Patterns
+
+When you see a number series, check these possibilities:
+
+1. Are the numbers themselves consecutive prime numbers?
+2. Are the differences consecutive prime numbers?
+3. Are consecutive prime numbers being multiplied?
+4. Are prime numbers appearing in alternate positions?
+
+**Important:** Not every series containing prime numbers follows a prime-number pattern. Always check the actual mathematical relationship.
+
+## 7. Quick Prime Number Table
+
+| Position | Prime number |
+|---:|---:|
+| 1 | 2 |
+| 2 | 3 |
+| 3 | 5 |
+| 4 | 7 |
+| 5 | 11 |
+| 6 | 13 |
+| 7 | 17 |
+| 8 | 19 |
+| 9 | 23 |
+| 10 | 29 |
+| 11 | 31 |
+| 12 | 37 |
+
+## 8. Practice Questions
+
+Find the missing numbers.
+
+1. `2, 3, 5, 7, 11, ?`
+2. `5, 7, 11, 13, 17, ?`
+3. `2, 4, 7, 12, 19, ?`
+4. `2, 6, 30, 210, ?`
+5. `2, 5, 3, 7, 5, 11, 7, ?`
+
+## 9. Final Revision
+
+- Prime numbers have exactly two factors.
+- 2 is the smallest prime number.
+- 2 is the only even prime number.
+- Prime numbers can appear directly in a series, in the differences, in multiplication patterns or in alternate positions.
+
+### Memory Trick 🧠
+
+**Prime numbers:** Check the numbers.
+
+**Prime differences:** Check the gaps.
+
+**Prime multiplication:** Check what each number is multiplied by.
+
+**Alternate primes:** Separate odd and even positions.
+
+---
+
+**Topic 2: Prime Number Variations – GitHub Notes Completed 📚**
