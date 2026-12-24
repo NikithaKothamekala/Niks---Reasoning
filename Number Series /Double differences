@@ -1,0 +1,160 @@
+# 📘 Number Series – Topic 1: Double Differences
+
+## 1. What are Double Differences?
+
+In a number series, sometimes the difference between consecutive numbers does not remain the same.
+
+In such cases, we calculate the differences once more.
+
+This is called the **Double Differences Method**.
+
+### 2. How to Solve?
+
+Follow these three steps:
+
+1. Find the difference between consecutive numbers.
+2. Find the difference between those differences.
+3. Identify the pattern and calculate the next number.
+
+## 3. Example 1
+
+**Find the missing number:**
+
+`2, 5, 10, 17, 26, ?`
+
+**Step 1: Find the first differences.**
+
+- 5 − 2 = 3
+- 10 − 5 = 5
+- 17 − 10 = 7
+- 26 − 17 = 9
+
+First differences:
+
+`3, 5, 7, 9`
+
+**Step 2: Find the second differences.**
+
+- 5 − 3 = 2
+- 7 − 5 = 2
+- 9 − 7 = 2
+
+Second differences:
+
+`2, 2, 2`
+
+**Step 3: Find the next difference.**
+
+The first differences increase by 2.
+
+Next difference = 9 + 2 = 11
+
+Next number = 26 + 11 = **37**
+
+✅ **Answer: 37**
+
+## 4. Example 2
+
+**Find the missing number:**
+
+`3, 8, 15, 24, 35, ?`
+
+**Step 1: First differences**
+
+- 8 − 3 = 5
+- 15 − 8 = 7
+- 24 − 15 = 9
+- 35 − 24 = 11
+
+First differences:
+
+`5, 7, 9, 11`
+
+**Step 2: Second differences**
+
+- 7 − 5 = 2
+- 9 − 7 = 2
+- 11 − 9 = 2
+
+Second differences:
+
+`2, 2, 2`
+
+**Step 3: Find the next number.**
+
+Next difference = 11 + 2 = 13
+
+Next number = 35 + 13 = **48**
+
+✅ **Answer: 48**
+
+## 5. Example 3
+
+**Find the missing number:**
+
+`4, 10, 18, 28, 40, ?`
+
+**Step 1: First differences**
+
+- 10 − 4 = 6
+- 18 − 10 = 8
+- 28 − 18 = 10
+- 40 − 28 = 12
+
+First differences:
+
+`6, 8, 10, 12`
+
+**Step 2: Second differences**
+
+- 8 − 6 = 2
+- 10 − 8 = 2
+- 12 − 10 = 2
+
+Second differences:
+
+`2, 2, 2`
+
+**Step 3: Find the next number.**
+
+Next difference = 12 + 2 = 14
+
+Next number = 40 + 14 = **54**
+
+✅ **Answer: 54**
+
+## 6. Important Points to Remember
+
+- Always calculate the first differences.
+- If the first differences are not constant, calculate the second differences.
+- If the second differences are constant, continue the same pattern.
+- Add the next first difference to the last number.
+- Do not confuse first differences with second differences.
+
+## 7. Quick Revision
+
+| First differences | Second differences |
+|---|---|
+| 3, 5, 7, 9 | 2, 2, 2 |
+| 5, 7, 9, 11 | 2, 2, 2 |
+| 6, 8, 10, 12 | 2, 2, 2 |
+
+## 8. Practice Questions
+
+Try solving these yourself:
+
+1. `2, 6, 12, 20, 30, ?`
+2. `1, 4, 9, 16, 25, ?`
+3. `3, 7, 13, 21, 31, ?`
+4. `5, 11, 19, 29, 41, ?`
+5. `2, 7, 14, 23, 34, ?`
+
+### Final Tip 💡
+
+**First Difference → Second Difference → Next Difference → Missing Number**
+
+Practice this method until you can identify the pattern quickly.
+
+---
+
+**Topic 1: Double Differences – GitHub Notes Completed 📚**
