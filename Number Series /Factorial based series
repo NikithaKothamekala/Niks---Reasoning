@@ -1,0 +1,237 @@
+Let's go, coder! 😎🔥 Now we're preparing your third separate GitHub note.
+
+# **Topic 3 – Factorial-Based Series**
+
+# 📘 Number Series – Topic 3: Factorial-Based Series
+
+## 1. What Is Factorial?
+
+Factorial means multiplying a number by all the positive whole numbers below it until 1.
+
+It is represented by the symbol `!`.
+
+For example:
+
+**4! = 4 × 3 × 2 × 1 = 24**
+
+**5! = 5 × 4 × 3 × 2 × 1 = 120**
+
+Remember:
+
+- 1! = 1
+- 2! = 2
+- 3! = 6
+- 4! = 24
+- 5! = 120
+- 6! = 720
+- 7! = 5040
+- 0! = 1
+
+## 2. Direct Factorial Series
+
+In this type, the numbers are simply factorial values.
+
+### Example 1
+
+Find the missing number:
+
+`1, 2, 6, 24, 120, ?`
+
+Step-by-step:
+
+- 1! = 1
+- 2! = 2
+- 3! = 6
+- 4! = 24
+- 5! = 120
+- 6! = 720
+
+✅ **Answer: 720**
+
+## 3. Factorial Minus 1
+
+Sometimes 1 is subtracted from each factorial.
+
+### Example 2
+
+Find the missing number:
+
+`0, 1, 5, 23, 119, ?`
+
+Step-by-step:
+
+- 1! − 1 = 0
+- 2! − 1 = 1
+- 3! − 1 = 5
+- 4! − 1 = 23
+- 5! − 1 = 119
+- 6! − 1 = 719
+
+✅ **Answer: 719**
+
+## 4. Factorial Plus 1
+
+Sometimes 1 is added to each factorial.
+
+### Example 3
+
+Find the missing number:
+
+`2, 3, 7, 25, 121, ?`
+
+Step-by-step:
+
+- 1! + 1 = 2
+- 2! + 1 = 3
+- 3! + 1 = 7
+- 4! + 1 = 25
+- 5! + 1 = 121
+- 6! + 1 = 721
+
+✅ **Answer: 721**
+
+## 5. Factorial With Multiplication
+
+In this type, factorial values are multiplied by another number.
+
+### Example 4
+
+Find the missing number:
+
+`2, 6, 24, 120, 720, ?`
+
+Step-by-step:
+
+- 1! × 2 = 2
+- 2! × 3 = 6
+- 3! × 4 = 24
+- 4! × 5 = 120
+- 5! × 6 = 720
+- 6! × 7 = 5040
+
+✅ **Answer: 5040**
+
+## 6. Factorial With Division
+
+Sometimes factorial values are divided by a number.
+
+### Example 5
+
+Find the missing number:
+
+`1, 1, 2, 6, 24, ?`
+
+Step-by-step:
+
+- 1! ÷ 1 = 1
+- 2! ÷ 2 = 1
+- 3! ÷ 3 = 2
+- 4! ÷ 4 = 6
+- 5! ÷ 5 = 24
+- 6! ÷ 6 = 120
+
+✅ **Answer: 120**
+
+## 7. Cumulative Factorial Series
+
+In this type, factorial values are added together.
+
+### Example 6
+
+Find the missing number:
+
+`1, 3, 9, 33, 153, ?`
+
+Step-by-step:
+
+- 1 = 1!
+- 1 + 2 = 3
+- 1 + 2 + 6 = 9
+- 1 + 2 + 6 + 24 = 33
+- 1 + 2 + 6 + 24 + 120 = 153
+
+Next:
+
+153 + 720 = **873**
+
+✅ **Answer: 873**
+
+## 8. Descending Factorial Series
+
+In this type, factorial values decrease.
+
+### Example 7
+
+Find the missing number:
+
+`720, 120, 24, 6, 2, ?`
+
+Step-by-step:
+
+- 6! = 720
+- 5! = 120
+- 4! = 24
+- 3! = 6
+- 2! = 2
+- 1! = 1
+
+✅ **Answer: 1**
+
+## 9. How to Identify Factorial Patterns
+
+When you see a number series, check:
+
+1. Are the numbers factorial values?
+2. Is 1 added to or subtracted from factorial values?
+3. Are factorial values multiplied or divided by another number?
+4. Are factorial values added together?
+5. Are factorial values decreasing?
+
+## 10. Important Factorial Table
+
+| Number | Factorial |
+| ------ | --------- |
+| 0!     | 1         |
+| 1!     | 1         |
+| 2!     | 2         |
+| 3!     | 6         |
+| 4!     | 24        |
+| 5!     | 120       |
+| 6!     | 720       |
+| 7!     | 5040      |
+| 8!     | 40320     |
+
+## 11. Practice Questions
+
+Find the missing numbers.
+
+1. `1, 2, 6, 24, 120, ?`
+2. `2, 6, 24, 120, 720, ?`
+3. `0, 1, 5, 23, 119, ?`
+4. `2, 3, 7, 25, 121, ?`
+5. `1, 3, 9, 33, 153, ?`
+6. `720, 120, 24, 6, 2, ?`
+
+## 12. Final Revision
+
+- Factorial means multiplying numbers from the given number down to 1.
+- The symbol for factorial is `!`.
+- 5! = 5 × 4 × 3 × 2 × 1 = 120.
+- Factorial series can include addition, subtraction, multiplication and division.
+- Always check the factorial table when solving these questions.
+
+### Memory Trick 🧠
+
+**Factorial = Multiply backwards until 1.**
+
+Example:
+
+6! = 6 × 5 × 4 × 3 × 2 × 1 = 720.
+
+---
+
+**Topic 3: Factorial-Based Series – GitHub Notes Completed 📚**
+
+Save this as `03-Factorial-Based-Series.md`.
+
+Say **OK** when you're ready for our fourth and final topic today: Alternate and Mixed-Operation Series. 🚀
