@@ -1,0 +1,309 @@
+# 📘 Number Series – Topic 5: Missing Number Series
+
+## 1. What Is a Missing Number Series?
+
+A missing number series is a sequence in which one number is missing.
+
+Our job is to identify the pattern and find the missing number.
+
+Example:
+
+`2, 4, 6, ?, 10`
+
+Pattern: Add 2.
+
+6 + 2 = 8
+
+✅ Answer: **8**
+
+---
+
+## 2. Missing Number Using Addition
+
+### Example
+
+`5, 10, ?, 20, 25`
+
+Step 1: Observe the pattern.
+
+- 5 + 5 = 10
+- 10 + 5 = 15
+- 15 + 5 = 20
+- 20 + 5 = 25
+
+✅ Answer: **15**
+
+## 3. Missing Number Using Subtraction
+
+### Example
+
+`50, 45, ?, 35, 30`
+
+Step 1: Observe the pattern.
+
+- 50 − 5 = 45
+- 45 − 5 = 40
+- 40 − 5 = 35
+- 35 − 5 = 30
+
+✅ Answer: **40**
+
+## 4. Missing Number Using Multiplication
+
+### Example
+
+`2, 4, ?, 16, 32`
+
+Step 1: Observe the pattern.
+
+- 2 × 2 = 4
+- 4 × 2 = 8
+- 8 × 2 = 16
+- 16 × 2 = 32
+
+✅ Answer: **8**
+
+## 5. Missing Number Using Division
+
+### Example
+
+`160, 80, ?, 20, 10`
+
+Step 1: Observe the pattern.
+
+- 160 ÷ 2 = 80
+- 80 ÷ 2 = 40
+- 40 ÷ 2 = 20
+- 20 ÷ 2 = 10
+
+✅ Answer: **40**
+
+## 6. Missing Number Using Squares
+
+Square means multiplying a number by itself.
+
+### Example
+
+`1, 4, 9, ?, 25, 36`
+
+- 1 × 1 = 1
+- 2 × 2 = 4
+- 3 × 3 = 9
+- 4 × 4 = 16
+- 5 × 5 = 25
+- 6 × 6 = 36
+
+✅ Answer: **16**
+
+## 7. Missing Number Using Cubes
+
+Cube means multiplying a number by itself three times.
+
+### Example
+
+`1, 8, 27, ?, 125`
+
+- 1 × 1 × 1 = 1
+- 2 × 2 × 2 = 8
+- 3 × 3 × 3 = 27
+- 4 × 4 × 4 = 64
+- 5 × 5 × 5 = 125
+
+✅ Answer: **64**
+
+## 8. Missing Number Using Alternate Series
+
+In this type, two different patterns work together.
+
+### Example
+
+`2, 10, 4, ?, 6, 30, 8, 40`
+
+Separate odd and even positions.
+
+**Odd positions:**
+
+`2, 4, 6, 8`
+
+Pattern: Add 2.
+
+**Even positions:**
+
+`10, ?, 30, 40`
+
+Pattern: Add 10.
+
+10 + 10 = 20
+
+✅ Answer: **20**
+
+## 9. Missing Number Using Increasing Differences
+
+### Example
+
+`2, 5, 9, ?, 20, 27`
+
+Step 1: Find the differences.
+
+- 5 − 2 = 3
+- 9 − 5 = 4
+- ? − 9 = 5
+- 20 − ? = 6
+- 27 − 20 = 7
+
+The differences are:
+
+`3, 4, 5, 6, 7`
+
+Step 2: Find the missing number.
+
+9 + 5 = 14
+
+Check:
+
+14 + 6 = 20
+
+✅ Answer: **14**
+
+---
+
+## 10. How to Identify the Pattern
+
+Whenever you see a missing number:
+
+1. Check addition.
+2. Check subtraction.
+3. Check multiplication.
+4. Check division.
+5. Check square numbers.
+6. Check cube numbers.
+7. Check alternate positions.
+8. Check increasing differences.
+
+**Important:** Always verify the pattern using the numbers before and after the missing number.
+
+---
+
+## 11. Practice Questions
+
+Find the missing numbers.
+
+1. `3, 6, ?, 12, 15`
+2. `40, 35, ?, 25, 20`
+3. `2, 4, ?, 16, 32`
+4. `128, 64, ?, 16, 8`
+5. `1, 4, 9, ?, 25, 36`
+6. `1, 8, 27, ?, 125`
+7. `2, 10, 4, ?, 6, 30, 8, 40`
+8. `2, 5, 9, ?, 20, 27`
+9. `5, 10, ?, 40, 80`
+10. `100, 90, ?, 70, 60`
+11. `3, 7, 13, ?, 31`
+12. `1, 4, 3, 9, 5, ?, 7, 25`
+
+---
+
+## 12. 📝 Practice Question Solutions
+
+These selected questions cover the most important patterns.
+
+### Solution 1 – Question 4 (Division)
+
+`128, 64, ?, 16, 8`
+
+- 128 ÷ 2 = 64
+- 64 ÷ 2 = 32
+- 32 ÷ 2 = 16
+- 16 ÷ 2 = 8
+
+✅ Answer: **32**
+
+### Solution 2 – Question 6 (Cubes)
+
+`1, 8, 27, ?, 125`
+
+- 1 × 1 × 1 = 1
+- 2 × 2 × 2 = 8
+- 3 × 3 × 3 = 27
+- 4 × 4 × 4 = 64
+- 5 × 5 × 5 = 125
+
+✅ Answer: **64**
+
+### Solution 3 – Question 7 (Alternate Series)
+
+`2, 10, 4, ?, 6, 30, 8, 40`
+
+Odd positions:
+
+`2, 4, 6, 8`
+
+Even positions:
+
+`10, ?, 30, 40`
+
+Even positions increase by 10.
+
+10 + 10 = 20
+
+✅ Answer: **20**
+
+### Solution 4 – Question 8 (Increasing Differences)
+
+`2, 5, 9, ?, 20, 27`
+
+Differences:
+
+`+3, +4, +5, +6, +7`
+
+9 + 5 = 14
+
+Check: 14 + 6 = 20.
+
+✅ Answer: **14**
+
+### Solution 5 – Question 12 (Alternate Square Series)
+
+`1, 4, 3, 9, 5, ?, 7, 25`
+
+Odd positions:
+
+`1, 3, 5, 7`
+
+Even positions:
+
+`4, 9, ?, 25`
+
+Even positions are square numbers:
+
+- 2 × 2 = 4
+- 3 × 3 = 9
+- 4 × 4 = 16
+- 5 × 5 = 25
+
+✅ Answer: **16**
+
+---
+
+## 13. Final Revision
+
+| Pattern | What to remember |
+|---|---|
+| Addition | Numbers increase by adding |
+| Subtraction | Numbers decrease by subtracting |
+| Multiplication | Numbers grow through multiplication |
+| Division | Numbers decrease through division |
+| Squares | 1 × 1, 2 × 2, 3 × 3... |
+| Cubes | 1 × 1 × 1, 2 × 2 × 2... |
+| Alternate | Separate odd and even positions |
+| Increasing differences | Check the gaps between numbers |
+
+### 🧠 Memory Trick
+
+**Observe → Separate → Calculate → Verify**
+
+Don't randomly guess the missing number. Find a pattern that explains the entire sequence.
+
+---
+
+**Topic 5: Missing Number Series – Completed 📚**
